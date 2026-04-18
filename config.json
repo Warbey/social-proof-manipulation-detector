@@ -1,0 +1,21 @@
+{
+  "model_type": "classification",
+  "input_schema": {
+    "shape": [null, 7],
+    "dtype": "float64",
+    "feature_names": [
+      "tx_count_1h_spike",
+      "unique_wallets_1h",
+      "volume_concentration",
+      "timing_cluster_score",
+      "wallet_age_diversity",
+      "cross_chain_flow",
+      "repeat_tx_pattern"
+    ]
+  },
+  "output_schema": {
+    "manipulation_detected": "int64"
+  },
+  "description": "Detects potential social-proof manipulation and coordinated fake volume using on-chain timing and behavior patterns. Useful for scam/hype detection and safer trading.",
+  "tags": ["web3", "security", "manipulation", "volume", "detection"]
+}
